@@ -1,5 +1,3 @@
-This file was written for David Chen's application to the Research Science Institute. It is not part of the normal documentation for the robot code.
-
 # About this codebase
 This repository is the robot code for FRC Team 852. The whole codebase is a team project. Several programmers work on it together during the competition season.
 
